@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>CVision Studio</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.logo {
+    font-size: 46px;
+    font-weight: bold;
+    color: #00d1c7;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 30px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card {
+    background: #1a1a1a;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card h3 {
+    text-align: center;
+    padding: 10px;
+}
+
+.card button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: #00d1c7;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact {
+    text-align: center;
+    padding: 40px;
+    background: #111;
+    margin-top: 40px;
+}
+
+.contact a {
+    display: block;
+    color: #00d1c7;
+    margin: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="hero">
+    <div class="logo">CVision Studio</div>
+    <p>Graphics • Web • Video</p>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <img src="GRAFIKI/02_BEZPIECZNY_DOM_v2.jpg">
+        <h3>Bezpieczny Dom</h3>
+        <button onclick="window.open('GRAFIKI/02_BEZPIECZNY_DOM_v2.jpg')">Otwórz</button>
+    </div>
+
+    <div class="card">
+        <img src="MINIATURKI/01_Nigdy_Wiecej_Glodu.jpg">
+        <h3>Nigdy Więcej Głodu</h3>
+        <button onclick="window.open('MINIATURKI/01_Nigdy_Wiecej_Glodu.jpg')">Otwórz</button>
+    </div>
+
+    <div class="card">
+        <img src="GRAFIKI/03_barber_reklamapoprawkav2.jpg">
+        <h3>Barber</h3>
+        <button onclick="window.open('GRAFIKI/03_barber_reklamapoprawkav2.jpg')">Otwórz</button>
+    </div>
+
+    <div class="card">
+        <img src="GRAFIKI/04_siłownia_postig.jpg">
+        <h3>Siłownia</h3>
+        <button onclick="window.open('GRAFIKI/04_siłownia_postig.jpg')">Otwórz</button>
+    </div>
+
+</div>
+
+<div class="contact">
+    <h2>Kontakt</h2>
+
+    <a href="mailto:cvisionstudio.pl@gmail.com">📧 Email</a>
+    <a href="https://instagram.com/cvisionstudio_">📸 Instagram</a>
+    <a href="https://www.facebook.com/profile.php?id=61590770040215" target="_blank">📘 Facebook</a>
+    <a href="https://tiktok.com/@cvisionstudio">🎵 TikTok</a>
+</div>
+
+</body>
+</html>
